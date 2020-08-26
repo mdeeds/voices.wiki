@@ -19,7 +19,7 @@ IO mapping:
 
 `4`
 
-`5 - PD5, OC??          CV Out?`
+`5 - OC0B               CV Out?`
 
 `6 - OC0A               CV Out?`
 
