@@ -19,7 +19,7 @@ IO mapping:
 
 `4`
 
-`5 - OC??               CV Out?`
+`5 - PD5, OC??          CV Out?`
 
 `6 - OC0A               CV Out?`
 
@@ -29,7 +29,7 @@ IO mapping:
 
 `9  - OC1A              62kHz PWM audio out`
 
-`10 - OC1A              62kHz PWM audio out`
+`10 - OC1B              62kHz PWM audio out`
 
 `11 - OC2A              CV Out?`
 
