@@ -13,19 +13,19 @@ IO mapping:
 
 `1  - TXD             MIDI output (thru)`
 
-`2`
+`2 - PD2              LED?`
 
 `3 - OC2B               CV Out?`
 
-`4`
+`4 - PD4              LED?`
 
 `5 - OC0B               CV Out?`
 
 `6 - OC0A               CV Out?`
 
-`7`
+`7 - PD7                LED?`
 
-`8`
+`8 - PDB0               LED?`
 
 `9  - OC1A              62kHz PWM audio out`
 
@@ -33,9 +33,9 @@ IO mapping:
 
 `11 - OC2A              CV Out?`
 
-`12`
+`12 - PB4               LED?`
 
-`13`
+`13 - PB5               LED?`
 
 `14 - A0                Knob ?`
 
